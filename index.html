@@ -1,0 +1,543 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Software Engineer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="#home">Portfolio</a>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#resume" class="nav-link">Resume</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Hi, I'm Bhanu Bhakta Bhattarai</h1>
+            <p class="hero-subtitle">Principal Software Engineer | AWS Certified Developer | Java, Spring Boot,
+                Microservices | Scalable & Secure Cloud Applications</p>
+            <a href="#projects" class="cta-button">View My Work</a>
+        </div>
+        <div class="hero-image">
+            <div class="avatar"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Results-driven Senior Software Engineer with 6+ years of experience building high-performance
+                        web applications and scalable, cloud-native backend systems. Skilled in modern architectures,
+                        system optimization, and upgrading legacy platforms for reliability and speed. Known for strong
+                        collaboration, clear communication, and a track record of delivering innovative, user-focused
+                        solutions. Committed to continuous learning and driving impact in fast-paced Agile environments.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>20+</h3>
+                            <p>Projects Delivered</p>
+                        </div>
+                        <div class="stat">
+                            <h3>5+</h3>
+                            <p>Team Members Led</p>
+                        </div>
+                        <div class="stat">
+                            <h3>99.9%</h3>
+                            <p>System Uptime</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume" class="resume">
+        <div class="container">
+            <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 2rem;">
+                <h2 class="section-title" style="margin: 0;">Resume</h2>
+                <button class="resume-toggle-btn" onclick="toggleFullResume(this)" title="Toggle Resume">
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+            </div>
+            <div class="resume-container" id="resumeContainer">
+                <div class="resume-content">
+                    <div class="resume-header">
+                        <h3>Bhanu Bhakta Bhattarai</h3>
+                        <h4 style="color: var(--text-muted); margin-top: 0.5rem; font-size: 1.1rem;">Principal Software
+                            Engineer | Full Stack Developer</h4>
+                        <p class="resume-contact">
+                            <span>
+                                <i class="fas fa-envelope"></i>
+                                Bhanu.bbhatt@gmail.com</span>
+                            <span>
+                                <i class="fas fa-phone"></i>
+                                +1 (437) 663-5209</span>
+                            <span>
+                                <i class="fas fa-map-marker-alt"></i>
+                                Mississauga, ON L5B 2E1</span>
+                            <span>
+                                <i class="fab fa-linkedin"></i>
+                                linkedin.com/in/bhanu-bhatt/</span>
+                        </p>
+                    </div>
+
+                    <div class="resume-section">
+                        <h4>
+                            <i class="fas fa-briefcase"></i>
+                            Professional Summary
+                        </h4>
+                        <p>Results-oriented Principal Software Engineer with 6+ years of experience in
+                            building scalable web applications and cloud-native backend systems using Java,
+                            Spring Boot, and microservices architecture. Skilled in event-driven systems
+                            (Kafka), DevOps practices, and Agile methodologies. Known for modernizing legacy
+                            systems, solving complex technical challenges, and mentoring teams to deliver
+                            high-impact solutions.</p>
+                    </div>
+
+                    <div class="resume-section">
+                        <div class="resume-section-header" onclick="toggleSection(this)">
+                            <h4>
+                                <i class="fas fa-graduation-cap"></i>
+                                Experience
+                            </h4>
+                            <i class="fas fa-chevron-down toggle-icon"></i>
+                        </div>
+                        <div class="resume-section-content">
+                            <div class="resume-item">
+                                <div class="resume-item-header">
+                                    <h5>Consultant Backend Engineer</h5>
+                                    <span class="resume-date">Apr 2024 - Mar 2025</span>
+                                </div>
+                                <p class="resume-company">TechYatra (Remote - India)</p>
+                                <div class="resume-intro">
+                                    <p><strong>Shift Management Platform for Healthcare Professionals:</strong> Built a
+                                        cloud-native platform enabling medical staff to manage schedules, track
+                                        availability, swap shifts, and streamline payment reconciliation. Delivered
+                                        scalable backend services, secure authentication, and efficient data workflows
+                                        while collaborating closely with a founding team to ship a high-quality MVP in
+                                        an Agile environment.</p>
+                                </div>
+                                <ul class="resume-details">
+                                    <li>Designed and implemented a serverless backend using AWS Lambda, SNS, Java
+                                        21, and Amazon Cognito for scalability and secure authentication.</li>
+                                    <li>Led the design and evolution of robust PostgreSQL database architectures.</li>
+                                    <li>Delivered end-to-end backend solutions including schema design, API
+                                        development, and system integration.</li>
+                                    <li>Built cloud-native components using Python, DynamoDB, and S3 for document
+                                        storage and real-time processing.</li>
+                                    <li>Collaborated with a small founding team to rapidly iterate and deliver a
+                                        functional MVP in an Agile setup.</li>
+                                </ul>
+                            </div>
+
+                            <div class="resume-item">
+                                <div class="resume-item-header">
+                                    <h5>Principal Software Engineer</h5>
+                                    <span class="resume-date">Apr 2022 - Aug 2023</span>
+                                </div>
+                                <p class="resume-company">iCIMS</p>
+                                <div class="resume-intro">
+                                    <p><strong>Backend Engineering & Platform Modernization:</strong> Led the
+                                        development, optimization, and modernization of backend services across
+                                        distributed systems, delivering high uptime, scalable architectures, and
+                                        measurable improvements in performance, reliability, and team productivity.
+                                        Drove automation, testing excellence, and cross-functional collaboration while
+                                        mentoring engineers and shaping technical strategy.</p>
+                                </div>
+                                <ul class="resume-details">
+                                    <li>Spearheaded backend development using Java 11, Spring Boot, Groovy, and
+                                        microservices, achieving over 99.9% uptime and seamless production
+                                        scalability.</li>
+                                    <li>Architected and deployed a Selenium-based automated testing framework,
+                                        reducing regression cycles by 30% and increasing release confidence.</li>
+                                    <li>Modernized legacy Java systems by migrating to Java 11 and implementing
+                                        robust error handling with controller advice and Log4j, reducing production
+                                        incidents by 20%.</li>
+                                    <li>Drove continuous improvement through detailed code reviews and performance
+                                        tuning, reducing technical debt and improving application efficiency.</li>
+                                    <li>Led end-to-end solution design for complex customer requirements, ensuring
+                                        scalability, security, and alignment with business goals.</li>
+                                    <li>Developed CloudFormation (YAML) automation templates enabling reproducible,
+                                        consistent infrastructure deployments.</li>
+                                    <li>Collaborated with globally distributed teams to deliver high-impact features
+                                        aligned with strategic product objectives.</li>
+                                    <li>Established a test coverage checkpoint in the code review workflow,
+                                        achieving 99% coverage on new and refactored code using JUnit and Mockito.
+                                    </li>
+                                    <li>Architected and optimized PostgreSQL database schemas to ensure scalability,
+                                        data integrity, and performance across distributed systems.</li>
+                                    <li>Led a team of 5 engineers to redesign onboarding and reporting modules using
+                                        MongoDB’s flexible schema, improving data access patterns and boosting
+                                        system performance by 35%.</li>
+                                    <li>Mentored and upskilled junior developers, increasing team delivery velocity
+                                        by 25% and strengthening engineering culture.</li>
+                                </ul>
+                            </div>
+
+                            <div class="resume-item">
+                                <div class="resume-item-header">
+                                    <h5>Senior Software Engineer</h5>
+                                    <span class="resume-date">Jul 2020 - Mar 2022</span>
+                                </div>
+                                <p class="resume-company">GlobalLogic</p>
+                                <div class="resume-intro">
+                                    <p><strong>Enterprise API & Platform Engineering:</strong> Delivered
+                                        high-performance RESTful APIs, automated deployment pipelines, secure
+                                        authentication flows, and scalable data-processing systems across distributed
+                                        enterprise environments. </p>
+                                </div>
+                                <ul class="resume-details">
+                                    <li>Collaborated with functional and solution architects to build
+                                        high-performance RESTful APIs using Java 8/11, Spring Boot, JPA, and Kafka,
+                                        deployed in OpenShift environments.</li>
+                                    <li>Led CI/CD pipeline implementation using Jenkins and GitLab CI/CD,
+                                        contributing to a reusable deployment framework that reduced time to market
+                                        by 40%.</li>
+                                    <li>Implemented Single Sign-On (SSO) using OKTA IAM (OIDC, OAuth, SAML),
+                                        enhancing security and user experience.</li>
+                                    <li>Developed STP (Straight Through Processing) pipelines for real-time
+                                        transaction flows using Java, Spring Boot, and Kafka, reducing manual
+                                        intervention by 95%.</li>
+                                    <li>Actively participated in Agile ceremonies, improving sprint planning,
+                                        estimations, and code reviews to strengthen product reliability.</li>
+                                    <li>Engineered scalable front-end solutions using ReactJS and Redux, improving
+                                        responsiveness and feature delivery.</li>
+                                    <li>Designed and built a reusable ETL framework supporting bulk CSV and Excel
+                                        data operations, streamlining system-wide data integration.</li>
+                                    <li>Achieved a 30% improvement in system response time by implementing Redis and
+                                        Spring caching strategies.</li>
+                                    <li>Optimized complex PL/SQL queries for large-scale databases, reducing average
+                                        execution time by 2 seconds.</li>
+                                </ul>
+                            </div>
+
+                            <div class="resume-item">
+                                <div class="resume-item-header">
+                                    <h5>Software Engineer</h5>
+                                    <span class="resume-date">Jul 2018 - Jun 2020</span>
+                                </div>
+                                <p class="resume-company">GlobalLogic</p>
+                                <ul class="resume-details">
+                                    <li>Developed backend utilities using Java 8, Spring Boot, and security frameworks
+                                    </li>
+                                    <li>Created and executed 200+ unit test cases, reducing defects by 20%</li>
+                                    <li>Debugged and fixed Angular issues in forms and component rendering</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="resume-section">
+                        <div class="resume-section-header" onclick="toggleSection(this)">
+                            <h4>
+                                <i class="fas fa-book"></i>
+                                Education
+                            </h4>
+                            <i class="fas fa-chevron-down toggle-icon"></i>
+                        </div>
+                        <div class="resume-section-content">
+                            <div class="resume-item">
+                                <div class="resume-item-header">
+                                    <h5>Postgraduate Certificate, Artificial Intelligence</h5>
+                                    <span class="resume-date">2023 - 2025</span>
+                                </div>
+                                <p class="resume-company">Georgian College</p>
+                            </div>
+                            <div class="resume-item">
+                                <div class="resume-item-header">
+                                    <h5>Bachelor of Engineering, Computer Science</h5>
+                                    <span class="resume-date">2014 - 2018</span>
+                                </div>
+                                <p class="resume-company">Visvesvaraya Technological University</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="resume-section">
+                        <div class="resume-section-header" onclick="toggleSection(this)">
+                            <h4>
+                                <i class="fas fa-certificate"></i>
+                                Certifications & Awards
+                            </h4>
+                            <i class="fas fa-chevron-down toggle-icon"></i>
+                        </div>
+                        <div class="resume-section-content">
+                            <ul class="resume-certs">
+                                <li>AWS Certified Developer – Associate (2025)</li>
+                                <li>Agile Foundations | LinkedIn (2025)</li>
+                                <li>Velocity Award - iCIMS (08/2022)</li>
+                                <li>Sabre Hackathon Winner (Aug 2019)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="resume-sidebar">
+                    <button class="download-btn" onclick="printResume()" title="Download Resume">
+                        <i class="fas fa-download"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3>Healthcare Shift Management Platform</h3>
+                    <p>Designed and implemented serverless backend architecture for a shift
+                        management system using AWS Lambda, SNS, and Amazon Cognito with real-time
+                        processing capabilities.</p>
+                    <div class="project-tags">
+                        <span class="tag">AWS Lambda</span>
+                        <span class="tag">Java 21</span>
+                        <span class="tag">DynamoDB</span>
+                        <span class="tag">Python</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>Applicant Tracking System (iCIMS)</h3>
+                    <p>Spearheaded backend services maintenance and modernization using Java 11 and
+                        Spring Boot, achieving 99.9% uptime with 30% performance improvement.</p>
+                    <div class="project-tags">
+                        <span class="tag">Java 11</span>
+                        <span class="tag">Spring Boot</span>
+                        <span class="tag">Microservices</span>
+                        <span class="tag">CloudFormation</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-exchange-alt"></i>
+                    </div>
+                    <h3>Real-Time Transaction Processing System</h3>
+                    <p>Implemented STP (Straight-Through Processing) pipelines using Kafka for
+                        real-time transaction flows, reducing manual intervention by 95%.</p>
+                    <div class="project-tags">
+                        <span class="tag">Apache Kafka</span>
+                        <span class="tag">Spring Boot</span>
+                        <span class="tag">REST APIs</span>
+                        <span class="tag">PostgreSQL</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <h3>SSO & OAuth2 Security Implementation</h3>
+                    <p>Architected and implemented Single Sign-On (SSO) solutions with OKTA IAM
+                        using OIDC, OAuth 2.0, and SAML protocols for enterprise security.</p>
+                    <div class="project-tags">
+                        <span class="tag">Spring Security</span>
+                        <span class="tag">OAuth 2.0</span>
+                        <span class="tag">OKTA IAM</span>
+                        <span class="tag">JWT</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-box"></i>
+                    </div>
+                    <h3>ETL Data Processing Framework</h3>
+                    <p>Designed and developed reusable ETL framework for bulk data upload/download
+                        via CSV and Excel with performance optimization.</p>
+                    <div class="project-tags">
+                        <span class="tag">Apache Spark</span>
+                        <span class="tag">Hive</span>
+                        <span class="tag">Java</span>
+                        <span class="tag">AWS S3</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-tachometer-alt"></i>
+                    </div>
+                    <h3>CI/CD Pipeline & DevOps Automation</h3>
+                    <p>Led implementation of automated CI/CD pipelines using Jenkins and GitLab
+                        CI/CD, reducing time-to-market by 40% with infrastructure as code.</p>
+                    <div class="project-tags">
+                        <span class="tag">Jenkins</span>
+                        <span class="tag">GitLab CI/CD</span>
+                        <span class="tag">Docker</span>
+                        <span class="tag">Kubernetes</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Backend Development</h3>
+                    <ul>
+                        <li>Java 8–21 (Expert)</li>
+                        <li>Spring Boot & Spring Cloud</li>
+                        <li>REST APIs & GraphQL</li>
+                        <li>Microservices Architecture</li>
+                        <li>Spring Security & OAuth2</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Event-Driven Systems</h3>
+                    <ul>
+                        <li>Apache Kafka (Core, Streams, Connect)</li>
+                        <li>RabbitMQ</li>
+                        <li>AWS SQS/SNS</li>
+                        <li>Event Sourcing</li>
+                        <li>Real-time Processing</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Cloud & DevOps</h3>
+                    <ul>
+                        <li>AWS (EC2, Lambda, S3, Fargate, CloudFormation)</li>
+                        <li>Azure & GCP</li>
+                        <li>Docker & Kubernetes</li>
+                        <li>CI/CD (Jenkins, GitLab CI/CD)</li>
+                        <li>Infrastructure as Code</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Databases & Data</h3>
+                    <ul>
+                        <li>PostgreSQL, MySQL, MSSQL</li>
+                        <li>MongoDB & DynamoDB</li>
+                        <li>Elasticsearch</li>
+                        <li>Apache Spark & Hive</li>
+                        <li>Hadoop</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Frontend & Testing</h3>
+                    <ul>
+                        <li>React.js & Redux</li>
+                        <li>JavaScript/TypeScript</li>
+                        <li>Angular</li>
+                        <li>JUnit, Mockito, Testcontainers</li>
+                        <li>Selenium Automation</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Additional Skills</h3>
+                    <ul>
+                        <li>Redis & Caching Strategies</li>
+                        <li>ELK Stack & Monitoring</li>
+                        <li>Agile & Scrum</li>
+                        <li>SOLID Principles</li>
+                        <li>Linux/Bash Scripting</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <p>I'm always interested in hearing about new projects and opportunities. Feel
+                    free to reach out!</p>
+                <div class="contact-methods">
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=Bhanu.bbhatt@gmail.com" class="contact-link"
+                        target="_blank">
+                        <i class="fas fa-envelope"></i>
+                        <span>Bhanu.bbhatt@gmail.com</span>
+                    </a>
+                    <a href="tel:+14376635209" class="contact-link">
+                        <i class="fas fa-phone"></i>
+                        <span>+1 (437) 663-5209</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/bhanu-bbhatt/" class="contact-link" target="_blank">
+                        <i class="fab fa-linkedin"></i>
+                        <span>LinkedIn Profile</span>
+                    </a>
+                    <a href="https://www.google.com/maps/place/Mississauga,+ON" class="contact-link" target="_blank">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Mississauga, ON</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PDF Modal Popup -->
+    <div id="pdfModal" class="pdf-modal" style="display: none;">
+        <div class="pdf-modal-content">
+            <div class="pdf-modal-header">
+                <h3>Resume - Bhanu Bhakta Bhattarai</h3>
+                <div class="pdf-modal-actions">
+                    <button class="pdf-close-btn" onclick="closePDFModal()" title="Close">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+            </div>
+            <embed id="pdfEmbed" src="./Bhanu_Bhattarai_Resume.pdf" type="application/pdf" class="pdf-viewer" />
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
